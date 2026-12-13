@@ -15,8 +15,12 @@ even in multi-gigabyte files), and is **AOT- and trim-friendly** with zero exter
 ## Install
 
 ```
-dotnet add package SER.Lib
+dotnet add package SharpAstro.Ser
 ```
+
+From `2.0` the package is `SharpAstro.Ser`. Versions up to `1.2` were published as `SER.Lib`,
+which is deprecated; the code and the namespace are the same, so moving is a change of
+package reference only.
 
 ## Quick start
 

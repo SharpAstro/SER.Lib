@@ -14,7 +14,10 @@
          $(VERSION_PREFIX)$(VERSION_REV)+$(VERSION_HASH), whose prefix is read back from that same
          property. Bump it THERE; do not restate it here. -->
     <AssemblyVersion>$(VersionMajorMinor).0.0</AssemblyVersion>
-    <PackageId>SER.Lib</PackageId>
+    <!-- The package id carries the org prefix (SharpAstro/.github#20). Up to 1.2 it was
+         published as SER.Lib, deprecated on nuget.org in favour of this id; the move is why
+         2.0 is a major release. The assembly, the csproj and the namespace keep their names. -->
+    <PackageId>SharpAstro.Ser</PackageId>
     <Description>Reader and writer for the SER planetary-imaging video format (Lucam Recorder, spec v3), with memory-mapped frame-accurate random access and per-frame timestamps. Pure managed, AOT/trim friendly.</Description>
     <PackageTags>Astronomy;SER;Lucam;Video;Planetary;Imaging;Astrophotography</PackageTags>
     <Authors>Sebastian Godelet</Authors>
